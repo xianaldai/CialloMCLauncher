@@ -1,6 +1,6 @@
 # CialloMCLauncher 微软/mojang登录申请名CialloLauncher
 
-## 立即下载（最新 v0.4.26）
+## 立即下载（最新 v0.4.27）
 
 - **绝大多数 Windows 电脑直接点这里：** [下载 CialloLauncher-win-x64.exe](右键复制 Release 里 win-x64.exe 的链接贴到这里)
   > 免安装单文件，双击即用。**普通电脑请勿下载 `arm64` 版本。**
